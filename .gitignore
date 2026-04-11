@@ -60,6 +60,15 @@ dist-ssr/
 web/dist/
 web/public/assets/
 
-# Environment
+# Environment and secrets
 .env
-.env.local
+.env.*
+.secrets/
+*.pem
+*.key
+*.secret
+*.token
+credentials*
+
+# Claude Code local settings
+.claude/settings.local.json

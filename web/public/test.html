@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splendor API Test</title>
+    <style>
+        body {
+            font-family: monospace;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        button {
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px 5px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        #output {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .success { color: #4caf50; }
+        .error { color: #ff4444; }
+    </style>
+</head>
+<body>
+    <h1>Splendor API Test Page</h1>
+    <p>This page tests the API connection without React.</p>
+
+    <button onclick="testHealth()">Test Health (via Proxy)</button>
+    <button onclick="testCreateGame()">Test Create Game (via Proxy)</button>
+    <button onclick="testDirect()">Test Direct API (Port 5000)</button>
+
+    <div id="output">Click a button to test...</div>
+
+    <script>
+        const output = document.getElementById('output');
+
+        function log(message, type = 'info') {
+            const timestamp = new Date().toLocaleTimeString();
+            const className = type === 'error' ? 'error' : type === 'success' ? 'success' : '';
+            output.innerHTML += `<div class="${className}">[${timestamp}] ${message}</div>`;
+        }
+
+        async function testHealth() {
+            output.innerHTML = '';
+            log('Testing /api/health...');
+
+            try {
+                const response = await fetch('/api/health');
+                log(`Status: ${response.status} ${response.statusText}`);
+
+                const data = await response.json();
+                log('Response: ' + JSON.stringify(data, null, 2), 'success');
+            } catch (error) {
+                log('ERROR: ' + error.message, 'error');
+                log('Make sure the API server is running on port 5000', 'error');
+            }
+        }
+
+        async function testCreateGame() {
+            output.innerHTML = '';
+            log('Testing /api/game/new...');
+
+            try {
+                const requestBody = {
+                    num_players: 2,
+                    player_types: ['human', 'greedy']
+                };
+
+                log('Request: ' + JSON.stringify(requestBody, null, 2));
+
+                const response = await fetch('/api/game/new', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(requestBody)
+                });
+
+                log(`Status: ${response.status} ${response.statusText}`);
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    log('Game ID: ' + data.game_id, 'success');
+                    log('Message: ' + data.message, 'success');
+                    log('Current Player: ' + data.state.current_player, 'success');
+                    log('SUCCESS!', 'success');
+                } else {
+                    log('ERROR Response: ' + JSON.stringify(data, null, 2), 'error');
+                }
+            } catch (error) {
+                log('ERROR: ' + error.message, 'error');
+                log('Stack: ' + error.stack, 'error');
+            }
+        }
+
+        async function testDirect() {
+            output.innerHTML = '';
+            log('Testing direct connection to port 5000...');
+
+            try {
+                const response = await fetch('http://localhost:5000/api/health');
+                log(`Status: ${response.status} ${response.statusText}`);
+
+                const data = await response.json();
+                log('Response: ' + JSON.stringify(data, null, 2), 'success');
+                log('Direct connection works!', 'success');
+            } catch (error) {
+                log('ERROR: ' + error.message, 'error');
+                log('CORS Error: Make sure flask-cors is installed', 'error');
+            }
+        }
+    </script>
+</body>
+</html>

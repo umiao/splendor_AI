@@ -154,15 +154,32 @@ class MyAgent(BaseAgent):
 
 Edit `engine/core/rules.py` to change legal move generation or action application.
 
+## Web Prototype
+
+A fully playable browser-based game is available! See `WEB_README.md` for details.
+
+**Quick Start:**
+```bash
+# Terminal 1: Start API
+python api/app.py
+
+# Terminal 2: Start Web App
+cd web
+npm install
+npm run dev
+
+# Open browser: http://localhost:3000
+```
+
 ## Roadmap
 
 - [x] Core engine with complete rules
 - [x] Gym-like environment interface
 - [x] Random and Greedy agents
 - [x] Unit tests and determinism tests
-- [ ] Asset pipeline for card/noble images
-- [ ] Web prototype (React + TypeScript)
-- [ ] Flask API backend
+- [x] Asset pipeline for card/noble images
+- [x] Web prototype (React + TypeScript)
+- [x] Flask API backend
 - [ ] Advanced RL agents (DQN, PPO, etc.)
 
 ## License

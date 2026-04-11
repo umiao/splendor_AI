@@ -1,0 +1,1125 @@
+{
+  "version": "1.0.0",
+  "generated": "2024-11-13",
+  "cards": {
+    "tier_1": [
+      {
+        "id": "1_0",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "blue": 3
+        },
+        "image": "/assets/cards/card_tier1_0.png"
+      },
+      {
+        "id": "1_1",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "black": 2,
+          "blue": 1
+        },
+        "image": "/assets/cards/card_tier1_1.png"
+      },
+      {
+        "id": "1_2",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "green": 2,
+          "red": 2
+        },
+        "image": "/assets/cards/card_tier1_2.png"
+      },
+      {
+        "id": "1_3",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "red": 1,
+          "black": 3,
+          "green": 1
+        },
+        "image": "/assets/cards/card_tier1_3.png"
+      },
+      {
+        "id": "1_4",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "red": 2,
+          "green": 1,
+          "black": 1,
+          "blue": 1
+        },
+        "image": "/assets/cards/card_tier1_4.png"
+      },
+      {
+        "id": "1_5",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "green": 3,
+          "blue": 1,
+          "red": 1
+        },
+        "image": "/assets/cards/card_tier1_5.png"
+      },
+      {
+        "id": "1_6",
+        "tier": 1,
+        "points": 0,
+        "bonus": "white",
+        "cost": {
+          "blue": 1,
+          "green": 2,
+          "red": 1,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_6.png"
+      },
+      {
+        "id": "1_7",
+        "tier": 1,
+        "points": 1,
+        "bonus": "white",
+        "cost": {
+          "blue": 4
+        },
+        "image": "/assets/cards/card_tier1_7.png"
+      },
+      {
+        "id": "1_8",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "white": 3
+        },
+        "image": "/assets/cards/card_tier1_8.png"
+      },
+      {
+        "id": "1_9",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "white": 2,
+          "green": 1
+        },
+        "image": "/assets/cards/card_tier1_9.png"
+      },
+      {
+        "id": "1_10",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "red": 2,
+          "black": 2
+        },
+        "image": "/assets/cards/card_tier1_10.png"
+      },
+      {
+        "id": "1_11",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "white": 1,
+          "green": 3,
+          "red": 1
+        },
+        "image": "/assets/cards/card_tier1_11.png"
+      },
+      {
+        "id": "1_12",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "white": 1,
+          "green": 2,
+          "red": 2
+        },
+        "image": "/assets/cards/card_tier1_12.png"
+      },
+      {
+        "id": "1_13",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "black": 1,
+          "green": 2,
+          "white": 2
+        },
+        "image": "/assets/cards/card_tier1_13.png"
+      },
+      {
+        "id": "1_14",
+        "tier": 1,
+        "points": 0,
+        "bonus": "blue",
+        "cost": {
+          "white": 1,
+          "green": 1,
+          "red": 1,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_14.png"
+      },
+      {
+        "id": "1_15",
+        "tier": 1,
+        "points": 1,
+        "bonus": "blue",
+        "cost": {
+          "green": 4
+        },
+        "image": "/assets/cards/card_tier1_15.png"
+      },
+      {
+        "id": "1_16",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_16.png"
+      },
+      {
+        "id": "1_17",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "red": 2,
+          "blue": 1
+        },
+        "image": "/assets/cards/card_tier1_17.png"
+      },
+      {
+        "id": "1_18",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "white": 2,
+          "black": 2
+        },
+        "image": "/assets/cards/card_tier1_18.png"
+      },
+      {
+        "id": "1_19",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "blue": 1,
+          "red": 3,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_19.png"
+      },
+      {
+        "id": "1_20",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "blue": 1,
+          "red": 2,
+          "black": 2
+        },
+        "image": "/assets/cards/card_tier1_20.png"
+      },
+      {
+        "id": "1_21",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "red": 1,
+          "white": 3,
+          "blue": 1
+        },
+        "image": "/assets/cards/card_tier1_21.png"
+      },
+      {
+        "id": "1_22",
+        "tier": 1,
+        "points": 0,
+        "bonus": "green",
+        "cost": {
+          "blue": 1,
+          "white": 1,
+          "red": 1,
+          "black": 2
+        },
+        "image": "/assets/cards/card_tier1_22.png"
+      },
+      {
+        "id": "1_23",
+        "tier": 1,
+        "points": 1,
+        "bonus": "green",
+        "cost": {
+          "red": 4
+        },
+        "image": "/assets/cards/card_tier1_23.png"
+      },
+      {
+        "id": "1_24",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_24.png"
+      },
+      {
+        "id": "1_25",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "black": 2,
+          "white": 1
+        },
+        "image": "/assets/cards/card_tier1_25.png"
+      },
+      {
+        "id": "1_26",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "blue": 2,
+          "green": 2
+        },
+        "image": "/assets/cards/card_tier1_26.png"
+      },
+      {
+        "id": "1_27",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "white": 3,
+          "blue": 1,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_27.png"
+      },
+      {
+        "id": "1_28",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "white": 2,
+          "blue": 1,
+          "green": 1,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_28.png"
+      },
+      {
+        "id": "1_29",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "black": 1,
+          "blue": 3,
+          "white": 1
+        },
+        "image": "/assets/cards/card_tier1_29.png"
+      },
+      {
+        "id": "1_30",
+        "tier": 1,
+        "points": 0,
+        "bonus": "red",
+        "cost": {
+          "white": 2,
+          "blue": 2,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_30.png"
+      },
+      {
+        "id": "1_31",
+        "tier": 1,
+        "points": 1,
+        "bonus": "red",
+        "cost": {
+          "black": 4
+        },
+        "image": "/assets/cards/card_tier1_31.png"
+      },
+      {
+        "id": "1_32",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "green": 3
+        },
+        "image": "/assets/cards/card_tier1_32.png"
+      },
+      {
+        "id": "1_33",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "green": 2,
+          "red": 1
+        },
+        "image": "/assets/cards/card_tier1_33.png"
+      },
+      {
+        "id": "1_34",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "white": 2,
+          "blue": 2
+        },
+        "image": "/assets/cards/card_tier1_34.png"
+      },
+      {
+        "id": "1_35",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "red": 1,
+          "green": 1,
+          "blue": 3
+        },
+        "image": "/assets/cards/card_tier1_35.png"
+      },
+      {
+        "id": "1_36",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "red": 2,
+          "green": 1,
+          "blue": 2
+        },
+        "image": "/assets/cards/card_tier1_36.png"
+      },
+      {
+        "id": "1_37",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "green": 1,
+          "white": 2,
+          "blue": 2
+        },
+        "image": "/assets/cards/card_tier1_37.png"
+      },
+      {
+        "id": "1_38",
+        "tier": 1,
+        "points": 0,
+        "bonus": "black",
+        "cost": {
+          "red": 1,
+          "green": 1,
+          "white": 1,
+          "blue": 2
+        },
+        "image": "/assets/cards/card_tier1_38.png"
+      },
+      {
+        "id": "1_39",
+        "tier": 1,
+        "points": 1,
+        "bonus": "black",
+        "cost": {
+          "white": 4
+        },
+        "image": "/assets/cards/card_tier1_39.png"
+      }
+    ],
+    "tier_2": [
+      {
+        "id": "2_0",
+        "tier": 2,
+        "points": 1,
+        "bonus": "white",
+        "cost": {
+          "blue": 3,
+          "green": 2,
+          "red": 2
+        },
+        "image": "/assets/cards/card_tier1_0.png"
+      },
+      {
+        "id": "2_1",
+        "tier": 2,
+        "points": 1,
+        "bonus": "white",
+        "cost": {
+          "green": 3,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_1.png"
+      },
+      {
+        "id": "2_2",
+        "tier": 2,
+        "points": 2,
+        "bonus": "white",
+        "cost": {
+          "blue": 5
+        },
+        "image": "/assets/cards/card_tier1_2.png"
+      },
+      {
+        "id": "2_3",
+        "tier": 2,
+        "points": 2,
+        "bonus": "white",
+        "cost": {
+          "green": 1,
+          "red": 4,
+          "black": 2
+        },
+        "image": "/assets/cards/card_tier1_3.png"
+      },
+      {
+        "id": "2_4",
+        "tier": 2,
+        "points": 2,
+        "bonus": "white",
+        "cost": {
+          "red": 5,
+          "blue": 3
+        },
+        "image": "/assets/cards/card_tier1_4.png"
+      },
+      {
+        "id": "2_5",
+        "tier": 2,
+        "points": 3,
+        "bonus": "white",
+        "cost": {
+          "white": 6
+        },
+        "image": "/assets/cards/card_tier1_5.png"
+      },
+      {
+        "id": "2_6",
+        "tier": 2,
+        "points": 1,
+        "bonus": "blue",
+        "cost": {
+          "white": 2,
+          "green": 2,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_6.png"
+      },
+      {
+        "id": "2_7",
+        "tier": 2,
+        "points": 1,
+        "bonus": "blue",
+        "cost": {
+          "white": 3,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_7.png"
+      },
+      {
+        "id": "2_8",
+        "tier": 2,
+        "points": 2,
+        "bonus": "blue",
+        "cost": {
+          "red": 5
+        },
+        "image": "/assets/cards/card_tier1_8.png"
+      },
+      {
+        "id": "2_9",
+        "tier": 2,
+        "points": 2,
+        "bonus": "blue",
+        "cost": {
+          "white": 5,
+          "green": 3
+        },
+        "image": "/assets/cards/card_tier1_9.png"
+      },
+      {
+        "id": "2_10",
+        "tier": 2,
+        "points": 2,
+        "bonus": "blue",
+        "cost": {
+          "white": 2,
+          "red": 1,
+          "black": 4
+        },
+        "image": "/assets/cards/card_tier1_10.png"
+      },
+      {
+        "id": "2_11",
+        "tier": 2,
+        "points": 3,
+        "bonus": "blue",
+        "cost": {
+          "blue": 6
+        },
+        "image": "/assets/cards/card_tier1_11.png"
+      },
+      {
+        "id": "2_12",
+        "tier": 2,
+        "points": 1,
+        "bonus": "green",
+        "cost": {
+          "white": 3,
+          "blue": 2,
+          "red": 2
+        },
+        "image": "/assets/cards/card_tier1_12.png"
+      },
+      {
+        "id": "2_13",
+        "tier": 2,
+        "points": 1,
+        "bonus": "green",
+        "cost": {
+          "blue": 3,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_13.png"
+      },
+      {
+        "id": "2_14",
+        "tier": 2,
+        "points": 2,
+        "bonus": "green",
+        "cost": {
+          "black": 5
+        },
+        "image": "/assets/cards/card_tier1_14.png"
+      },
+      {
+        "id": "2_15",
+        "tier": 2,
+        "points": 2,
+        "bonus": "green",
+        "cost": {
+          "blue": 5,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_15.png"
+      },
+      {
+        "id": "2_16",
+        "tier": 2,
+        "points": 2,
+        "bonus": "green",
+        "cost": {
+          "white": 4,
+          "blue": 2,
+          "black": 1
+        },
+        "image": "/assets/cards/card_tier1_16.png"
+      },
+      {
+        "id": "2_17",
+        "tier": 2,
+        "points": 3,
+        "bonus": "green",
+        "cost": {
+          "green": 6
+        },
+        "image": "/assets/cards/card_tier1_17.png"
+      },
+      {
+        "id": "2_18",
+        "tier": 2,
+        "points": 1,
+        "bonus": "red",
+        "cost": {
+          "white": 2,
+          "red": 2,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_18.png"
+      },
+      {
+        "id": "2_19",
+        "tier": 2,
+        "points": 1,
+        "bonus": "red",
+        "cost": {
+          "white": 3,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_19.png"
+      },
+      {
+        "id": "2_20",
+        "tier": 2,
+        "points": 2,
+        "bonus": "red",
+        "cost": {
+          "white": 5
+        },
+        "image": "/assets/cards/card_tier1_20.png"
+      },
+      {
+        "id": "2_21",
+        "tier": 2,
+        "points": 2,
+        "bonus": "red",
+        "cost": {
+          "green": 1,
+          "black": 4,
+          "blue": 2
+        },
+        "image": "/assets/cards/card_tier1_21.png"
+      },
+      {
+        "id": "2_22",
+        "tier": 2,
+        "points": 2,
+        "bonus": "red",
+        "cost": {
+          "black": 5,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_22.png"
+      },
+      {
+        "id": "2_23",
+        "tier": 2,
+        "points": 3,
+        "bonus": "red",
+        "cost": {
+          "red": 6
+        },
+        "image": "/assets/cards/card_tier1_23.png"
+      },
+      {
+        "id": "2_24",
+        "tier": 2,
+        "points": 1,
+        "bonus": "black",
+        "cost": {
+          "blue": 2,
+          "green": 3,
+          "red": 2
+        },
+        "image": "/assets/cards/card_tier1_24.png"
+      },
+      {
+        "id": "2_25",
+        "tier": 2,
+        "points": 1,
+        "bonus": "black",
+        "cost": {
+          "green": 3,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_25.png"
+      },
+      {
+        "id": "2_26",
+        "tier": 2,
+        "points": 2,
+        "bonus": "black",
+        "cost": {
+          "green": 5
+        },
+        "image": "/assets/cards/card_tier1_26.png"
+      },
+      {
+        "id": "2_27",
+        "tier": 2,
+        "points": 2,
+        "bonus": "black",
+        "cost": {
+          "white": 3,
+          "green": 5
+        },
+        "image": "/assets/cards/card_tier1_27.png"
+      },
+      {
+        "id": "2_28",
+        "tier": 2,
+        "points": 2,
+        "bonus": "black",
+        "cost": {
+          "blue": 1,
+          "green": 4,
+          "red": 2
+        },
+        "image": "/assets/cards/card_tier1_28.png"
+      },
+      {
+        "id": "2_29",
+        "tier": 2,
+        "points": 3,
+        "bonus": "black",
+        "cost": {
+          "black": 6
+        },
+        "image": "/assets/cards/card_tier1_29.png"
+      }
+    ],
+    "tier_3": [
+      {
+        "id": "3_0",
+        "tier": 3,
+        "points": 3,
+        "bonus": "white",
+        "cost": {
+          "white": 3,
+          "blue": 3,
+          "green": 5,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_0.png"
+      },
+      {
+        "id": "3_1",
+        "tier": 3,
+        "points": 4,
+        "bonus": "white",
+        "cost": {
+          "red": 7
+        },
+        "image": "/assets/cards/card_tier1_1.png"
+      },
+      {
+        "id": "3_2",
+        "tier": 3,
+        "points": 4,
+        "bonus": "white",
+        "cost": {
+          "red": 6,
+          "blue": 3,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_2.png"
+      },
+      {
+        "id": "3_3",
+        "tier": 3,
+        "points": 5,
+        "bonus": "white",
+        "cost": {
+          "red": 7,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_3.png"
+      },
+      {
+        "id": "3_4",
+        "tier": 3,
+        "points": 3,
+        "bonus": "blue",
+        "cost": {
+          "blue": 3,
+          "green": 3,
+          "red": 5,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_4.png"
+      },
+      {
+        "id": "3_5",
+        "tier": 3,
+        "points": 4,
+        "bonus": "blue",
+        "cost": {
+          "black": 7
+        },
+        "image": "/assets/cards/card_tier1_5.png"
+      },
+      {
+        "id": "3_6",
+        "tier": 3,
+        "points": 4,
+        "bonus": "blue",
+        "cost": {
+          "white": 3,
+          "green": 3,
+          "black": 6
+        },
+        "image": "/assets/cards/card_tier1_6.png"
+      },
+      {
+        "id": "3_7",
+        "tier": 3,
+        "points": 5,
+        "bonus": "blue",
+        "cost": {
+          "white": 3,
+          "black": 7
+        },
+        "image": "/assets/cards/card_tier1_7.png"
+      },
+      {
+        "id": "3_8",
+        "tier": 3,
+        "points": 3,
+        "bonus": "green",
+        "cost": {
+          "white": 5,
+          "green": 3,
+          "red": 3,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_8.png"
+      },
+      {
+        "id": "3_9",
+        "tier": 3,
+        "points": 4,
+        "bonus": "green",
+        "cost": {
+          "white": 7
+        },
+        "image": "/assets/cards/card_tier1_9.png"
+      },
+      {
+        "id": "3_10",
+        "tier": 3,
+        "points": 4,
+        "bonus": "green",
+        "cost": {
+          "white": 6,
+          "blue": 3,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_10.png"
+      },
+      {
+        "id": "3_11",
+        "tier": 3,
+        "points": 5,
+        "bonus": "green",
+        "cost": {
+          "white": 7,
+          "blue": 3
+        },
+        "image": "/assets/cards/card_tier1_11.png"
+      },
+      {
+        "id": "3_12",
+        "tier": 3,
+        "points": 3,
+        "bonus": "red",
+        "cost": {
+          "white": 3,
+          "blue": 5,
+          "red": 3,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_12.png"
+      },
+      {
+        "id": "3_13",
+        "tier": 3,
+        "points": 4,
+        "bonus": "red",
+        "cost": {
+          "blue": 7
+        },
+        "image": "/assets/cards/card_tier1_13.png"
+      },
+      {
+        "id": "3_14",
+        "tier": 3,
+        "points": 4,
+        "bonus": "red",
+        "cost": {
+          "white": 3,
+          "blue": 6,
+          "black": 3
+        },
+        "image": "/assets/cards/card_tier1_14.png"
+      },
+      {
+        "id": "3_15",
+        "tier": 3,
+        "points": 5,
+        "bonus": "red",
+        "cost": {
+          "blue": 7,
+          "green": 3
+        },
+        "image": "/assets/cards/card_tier1_15.png"
+      },
+      {
+        "id": "3_16",
+        "tier": 3,
+        "points": 3,
+        "bonus": "black",
+        "cost": {
+          "white": 3,
+          "blue": 3,
+          "green": 3,
+          "black": 5
+        },
+        "image": "/assets/cards/card_tier1_16.png"
+      },
+      {
+        "id": "3_17",
+        "tier": 3,
+        "points": 4,
+        "bonus": "black",
+        "cost": {
+          "green": 7
+        },
+        "image": "/assets/cards/card_tier1_17.png"
+      },
+      {
+        "id": "3_18",
+        "tier": 3,
+        "points": 4,
+        "bonus": "black",
+        "cost": {
+          "white": 3,
+          "red": 3,
+          "green": 6
+        },
+        "image": "/assets/cards/card_tier1_18.png"
+      },
+      {
+        "id": "3_19",
+        "tier": 3,
+        "points": 5,
+        "bonus": "black",
+        "cost": {
+          "green": 7,
+          "red": 3
+        },
+        "image": "/assets/cards/card_tier1_19.png"
+      }
+    ]
+  },
+  "nobles": [
+    {
+      "id": "noble_0",
+      "points": 3,
+      "requirements": {
+        "white": 3,
+        "blue": 3,
+        "green": 3
+      },
+      "image": "/assets/nobles/noble_0.png"
+    },
+    {
+      "id": "noble_1",
+      "points": 3,
+      "requirements": {
+        "blue": 3,
+        "green": 3,
+        "red": 3
+      },
+      "image": "/assets/nobles/noble_1.png"
+    },
+    {
+      "id": "noble_2",
+      "points": 3,
+      "requirements": {
+        "green": 3,
+        "red": 3,
+        "black": 3
+      },
+      "image": "/assets/nobles/noble_2.png"
+    },
+    {
+      "id": "noble_3",
+      "points": 3,
+      "requirements": {
+        "red": 3,
+        "black": 3,
+        "white": 3
+      },
+      "image": "/assets/nobles/noble_3.png"
+    },
+    {
+      "id": "noble_4",
+      "points": 3,
+      "requirements": {
+        "black": 3,
+        "white": 3,
+        "blue": 3
+      },
+      "image": "/assets/nobles/noble_4.png"
+    },
+    {
+      "id": "noble_5",
+      "points": 3,
+      "requirements": {
+        "white": 4,
+        "red": 4
+      },
+      "image": "/assets/nobles/noble_5.png"
+    },
+    {
+      "id": "noble_6",
+      "points": 3,
+      "requirements": {
+        "blue": 4,
+        "black": 4
+      },
+      "image": "/assets/nobles/noble_6.png"
+    },
+    {
+      "id": "noble_7",
+      "points": 3,
+      "requirements": {
+        "green": 4,
+        "white": 4
+      },
+      "image": "/assets/nobles/noble_7.png"
+    },
+    {
+      "id": "noble_8",
+      "points": 3,
+      "requirements": {
+        "red": 4,
+        "blue": 4
+      },
+      "image": "/assets/nobles/noble_8.png"
+    },
+    {
+      "id": "noble_9",
+      "points": 3,
+      "requirements": {
+        "black": 4,
+        "green": 4
+      },
+      "image": "/assets/nobles/noble_9.png"
+    }
+  ]
+}

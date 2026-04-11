@@ -1,0 +1,32 @@
+.noble-display h3 {
+  color: #ffd700;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.nobles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.noble-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 0.75rem;
+  border-radius: 8px;
+  color: white;
+}
+
+.noble-points {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.noble-requirements {
+  font-size: 0.85rem;
+}
+
+.requirement {
+  margin-bottom: 0.2rem;
+}
